@@ -1,21 +1,62 @@
 {
-    "messageid": "bienvenida_update_comunidad",
-    "show": 0,
-    "cancelable": true,
-    "permadismissible": false,
-    "unique": true,
+    "messageid": "promo_nueva_app_v1",
+    "show": 72,
+    "cancelable": false,
+    "permadismissible": true,
+    "unique": false,
     "tempo": 0,
     "dialogo_remoto": [
         {
+            "tipo": "imagen",
+            "valor": "https://sonicko16.github.io/api/zeuscast-banner.jpg"
+        },
+        {
             "tipo": "texto",
             "formato": "markdown",
-            "valor": "### 🎉 ¡Actualización Exitosa!\n\nGracias por usar **Film Plus**. Hemos optimizado la aplicación para ofrecerte horas y horas del mejor entretenimiento. 🍿\n\n¿Quieres pedir una película, enterarte de los estrenos o simplemente charlar? ¡Te esperamos en nuestro grupo oficial!"
+            "valor": "**Deja WVC sin tocar tu TV.**"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Se integra automáticamente con Film"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Mismo receiver de WVC"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Chromecast, Roku y TV"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Cualquier web y formato"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": "✅ Control desde tu teléfono"
+        },
+        {
+            "tipo": "texto",
+            "formato": "markdown",
+            "valor": "⭐ *+1.000 descargas en Google Play*"
         },
         {
             "tipo": "boton",
-            "texto": "Grupo de Soporte ",
+            "texto": "⬇️ Instalar en Google Play",
+            "url": "https://play.google.com/store/apps/details?id=com.dclteam.zeuscastapp",
+            "color_fondo": "#0a81ff",
+            "color_texto": "#FFFFFF"
+        },
+        {
+            "tipo": "boton",
+            "texto": "Grupo de soporte",
             "url": "https://t.me/FAPlusSoporte",
-            "color_fondo": "#2CA5E0",
+            "color_fondo": "#424242",
             "color_texto": "#FFFFFF"
         }
     ]
