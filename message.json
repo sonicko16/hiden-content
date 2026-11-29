@@ -8,7 +8,7 @@
     "dialogo_remoto": [
         {
             "tipo": "imagen",
-            "valor": "https://sonicko16.github.io/api/zeuscast-banner.jpg"
+            "valor": "https://sonicko16.github.io/api/zeuscast-banner-3x2.jpg"
         },
         {
             "tipo": "texto",
@@ -18,27 +18,7 @@
         {
             "tipo": "texto",
             "formato": "plano",
-            "valor": "✅ Se integra automáticamente con Film"
-        },
-        {
-            "tipo": "texto",
-            "formato": "plano",
-            "valor": "✅ Mismo receiver de WVC"
-        },
-        {
-            "tipo": "texto",
-            "formato": "plano",
-            "valor": "✅ Chromecast, Roku y TV"
-        },
-        {
-            "tipo": "texto",
-            "formato": "plano",
-            "valor": "✅ Cualquier web y formato"
-        },
-        {
-            "tipo": "texto",
-            "formato": "plano",
-            "valor": "✅ Control desde tu teléfono"
+            "valor": "✅ Integración automática con Film\n✅ Chromecast, Roku y DLNA\n✅ Conecta por código a WVC en tu TV\n✅ Envía videos de cualquier web y formato\n✅ Control total desde tu teléfono"
         },
         {
             "tipo": "texto",
@@ -56,8 +36,13 @@
             "tipo": "boton",
             "texto": "Grupo de soporte",
             "url": "https://t.me/FAPlusSoporte",
-            "color_fondo": "#424242",
+            "color_fondo": "#616161",
             "color_texto": "#FFFFFF"
+        },
+        {
+            "tipo": "texto",
+            "formato": "plano",
+            "valor": ""
         }
     ]
 }
