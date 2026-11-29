@@ -8,12 +8,12 @@
     "dialogo_remoto": [
         {
             "tipo": "imagen",
-            "valor": "https://sonicko16.github.io/api/zeuscast-banner-3x2.jpg"
+            "valor": "https://sonicko16.github.io/api/zeuscast-banner-v2.jpg"
         },
         {
             "tipo": "texto",
             "formato": "markdown",
-            "valor": "**Deja WVC sin tocar tu TV.**"
+            "valor": "**Olvida WVC sin tocar tu TV.**"
         },
         {
             "tipo": "texto",
@@ -38,11 +38,6 @@
             "url": "https://t.me/FAPlusSoporte",
             "color_fondo": "#616161",
             "color_texto": "#FFFFFF"
-        },
-        {
-            "tipo": "texto",
-            "formato": "plano",
-            "valor": ""
         }
     ]
 }
