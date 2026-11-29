@@ -13,12 +13,12 @@
         {
             "tipo": "texto",
             "formato": "markdown",
-            "valor": "**Olvida WVC sin tocar tu TV.**"
+            "valor": "**Nueva alternativa a WVC, sin tocar tu TV.**"
         },
         {
             "tipo": "texto",
             "formato": "plano",
-            "valor": "✅ Integración automática con Film\n✅ Chromecast, Roku y DLNA\n✅ Conecta por código a WVC en tu TV\n✅ Envía videos de cualquier web y formato\n✅ Control total desde tu teléfono"
+            "valor": "✅ Integración automática con Film (Al instalarla, \"Ver en TV\" cambia a Zeus)\n✅ Chromecast, Roku y DLNA\n✅ Conecta por código a WVC en tu TV\n✅ Envía videos de cualquier web y formato\n✅ Control total desde tu teléfono"
         },
         {
             "tipo": "texto",
