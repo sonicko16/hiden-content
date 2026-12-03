@@ -1,9 +1,9 @@
 {
     "messageid": "promo_nueva_app_v1",
-    "show": 72,
+    "show": 0,
     "cancelable": false,
     "permadismissible": false,
-    "unique": false,
+    "unique": true,
     "tempo": 0,
     "dialogo_remoto": [
         {
