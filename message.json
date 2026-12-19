@@ -1,6 +1,6 @@
 {
-    "messageid": "promo_nueva_app_v2",
-    "show": 96,
+    "messageid": "promo_nueva_v2",
+    "show": 0,
     "cancelable": false,
     "permadismissible": false,
     "unique": true,
