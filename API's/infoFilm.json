@@ -60,5 +60,6 @@
 	"universalSearch":"https://raw.githubusercontent.com/sonicko16/hiden-content/master/API%27s/universaldata.txt",
 	"universalScripts":"https://raw.githubusercontent.com/sonicko16/vip/master/universalscripts.txt",
 	"deprecateds":["esplay","okru.link","sbstream","plusvip.net","tomatomatela","hqq.to","hqq.tv","netu.to","netu.tv","waaw.to","waaw.tv","zplayer.live","rapidvid.to","rapidvideo.com","openload","streamango.com","verystream.com","tutumeme.net","openplay.vip","p2p.fembad.co","vadacloud.com","pelisgratis.live","youtube.com"],
-	"obsoletos":["esplay","okru.link","sbstream","plusvip.net","service-r.html","tomatomatela","waaw.to","waaw.tv","hqq.to","hqq.tv","netu.to","netu.tv","zplayer.live","rapidvid.to","rapidvideo.com","openload","streamango.com","verystream.com","tutumeme.net","openplay.vip","p2p.fembad.co","vadacloud.com","pelisgratis","youtube.com"]
+	"obsoletos":["esplay","okru.link","sbstream","plusvip.net","service-r.html","tomatomatela","waaw.to","waaw.tv","hqq.to","hqq.tv","netu.to","netu.tv","zplayer.live","rapidvid.to","rapidvideo.com","openload","streamango.com","verystream.com","tutumeme.net","openplay.vip","p2p.fembad.co","vadacloud.com","pelisgratis","youtube.com"],
+	"m3u8_patterns": ["master.txt","playlist.txt","categoria.txt","pagina-v1-a1.txt","index-v1-a1.txt","-v1-a1.txt","manifest.txt","stream.txt","video.txt","master.php","playlist.php","doc.php","m.php"],
 }
