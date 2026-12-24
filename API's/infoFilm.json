@@ -3,8 +3,8 @@
 	"enlace2":"https://github.com/sonicko16/hiden-content/raw/master/Film_App_v5.0.6.apk",
 	"actual":"5.0.6",
 	"mensaje":"Si tienes problemas para instalar la actualización puedes visitar:\n\nhttps://film-app.github.io\nó\nhttps://x.com/filmapp1\n\nAhí podrás descargar el apk oficial.\n\nChangelog:\n\n-Se corrgieron errores de estabilidad.\n-Se agregó nuevamente 1DM como opción de descarga.\n-Se mejoraron las descargas directas.",
-	"paquete":"com.digitalproshare.filmapp",
-	"anteriores":"com.thisislaw.randomapp",
+	"paquete":"com.dpsultimate.oldmas",
+	"anteriores":"com.thisislaw.randomapp-com.digitalproshare.filmapp",
 	"key":"6f88c34b0a6e5f4da96032485395a0ea",
 	"obligatoria":true,
 	"fembedHost":"vanfem.com",
@@ -62,4 +62,6 @@
 	"deprecateds":["esplay","okru.link","sbstream","plusvip.net","tomatomatela","hqq.to","hqq.tv","netu.to","netu.tv","waaw.to","waaw.tv","zplayer.live","rapidvid.to","rapidvideo.com","openload","streamango.com","verystream.com","tutumeme.net","openplay.vip","p2p.fembad.co","vadacloud.com","pelisgratis.live","youtube.com"],
 	"obsoletos":["esplay","okru.link","sbstream","plusvip.net","service-r.html","tomatomatela","waaw.to","waaw.tv","hqq.to","hqq.tv","netu.to","netu.tv","zplayer.live","rapidvid.to","rapidvideo.com","openload","streamango.com","verystream.com","tutumeme.net","openplay.vip","p2p.fembad.co","vadacloud.com","pelisgratis","youtube.com"],
 	"m3u8_patterns": ["master.txt","playlist.txt","categoria.txt","pagina-v1-a1.txt","index-v1-a1.txt","-v1-a1.txt","manifest.txt","stream.txt","video.txt","master.php","playlist.php","doc.php","m.php"],
+	"playerpkg":"",
+	"ppublished":""
 }
