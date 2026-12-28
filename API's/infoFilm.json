@@ -46,6 +46,7 @@
 	"sbM3u8":true,
 	"loadInMain":false,
 	"alfrente":false,
+	"newIcon":true,
 	"zeusRegex":"voe.sx|vincentincludesuccessful|brookethoughi|jamesstartstudent|ryanagoinvolve|jasonresponsemeasure|graceaddresscommunity|shannonpersonalcost|loriwithinfamily",
 	"aresRegex":"streamwish|wishembed|embedwish|wishfast|obeywish|swhoi.com|playerwish|hlswish|pfwish|okhd.nu|ghbrisk|hglink|vsembed",
 	"pegasusRegex":"uknown4now",
